@@ -4,5 +4,6 @@
 
 # Sobre o Chatbot
 
-* Você pode observar o arquivo intents clicando aqui, este, é responsavel pelo sistema de perguntas e respostas
-* Confira o Chatbot na prática clicando aqui
+* Você pode observar o arquivo intents clicando [aqui](https://github.com/zKatakan/CC7711/blob/main/chatbot/chatbot/intents.json), este, é responsavel pelo sistema de perguntas e respostas
+* Confira o Chatbot na prática clicando [aqui](https://github.com/zKatakan/CC7711/blob/main/chatbot/chatbot/chatbot.py)
+* Você pode ver o main clicando [aqui](https://github.com/zKatakan/CC7711/blob/main/chatbot/chatbot/main.py)
