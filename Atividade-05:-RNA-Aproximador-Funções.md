@@ -11,7 +11,7 @@ from sklearn.neural_network import MLPRegressor
 from sklearn.preprocessing import MaxAbsScaler
 
 print('Carregando Arquivo de teste')
-arquivo = np.load('teste5.npy')
+arquivo = np.load('teste5.npy') # coloque aqui o arquivo .npy para fazer os testes
 x = arquivo[0]
 
 
@@ -19,10 +19,10 @@ scale= MaxAbsScaler().fit(arquivo[1])
 y = np.ravel(scale.transform(arquivo[1]))
 
 
-iteracoes = 15000
+iteracoes = 15000 # modifique aqui a qntd de iterações que for necessário p/ o melhor resultado
 
 for i in range(0, 10):
-
+                                          # modifique aqui p/ decidir a melhor qntd de neurônios p/ sua rede neural
   regr = MLPRegressor(hidden_layer_sizes=(20,20),
                       max_iter=iteracoes,
                       activation='tanh', #{'identity', 'logistic', 'tanh', 'relu'},
